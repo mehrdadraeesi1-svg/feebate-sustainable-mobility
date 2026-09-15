@@ -70,6 +70,9 @@ The repository does not contain the proprietary AMESim project or a fully recons
 
 Citation metadata are provided in `CITATION.cff`. A version-specific Zenodo DOI will be added after the first GitHub release is archived.
 
-## License
+## Licenses
 
-The source code is provided under the MIT License. Before public release, the authors should confirm that the same license is intended to cover the two author-owned time-speed data files; otherwise, a separate data license should be added.
+The source code is provided under the MIT License in the repository-root
+`LICENSE` file. The author-owned TDC-2 and TDC-3 time-speed data are provided
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0),
+as specified in `data/LICENSE`.
