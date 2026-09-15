@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or the shared driving profiles, please cite this repository and the associated article."
+title: "Feebate Sustainable Mobility: analysis code and TDC-2/TDC-3 driving profiles"
+type: software
+authors:
+  - family-names: "Raeesi"
+    given-names: "Mehrdad"
+  - family-names: "Qasemian"
+    given-names: "Ali"
+version: 1.0.0
+date-released: 2026-09-15
+repository-code: "https://github.com/mehrdadraeesi1-svg/feebate-sustainable-mobility"
+keywords:
+  - feebate
+  - sustainable mobility
+  - driving cycle
+  - multi-objective optimization
+license: MIT
