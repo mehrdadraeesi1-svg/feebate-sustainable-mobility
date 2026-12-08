@@ -1,0 +1,9 @@
+cycle,reference,n_seeds,fee_threshold,gap_mean_bn,gap_sd_bn,gap_ci95_halfwidth_bn,gap_min_bn,gap_max_bn
+WLTC,WLTC,5,fleet_average,0.0,0.0,0.0,0.0,0.0
+TDC-1,WLTC,5,fleet_average,0.0032,0.0019,0.0024,0.0009,0.0061
+TDC-2,WLTC,5,fleet_average,1.3721,0.0034,0.0043,1.3672,1.3765
+TDC-3,WLTC,5,fleet_average,-0.0098,0.0017,0.0021,-0.0118,-0.0072
+WLTC,WLTC,5,baseline_car,0.0,0.0,0.0,0.0,0.0
+TDC-1,WLTC,5,baseline_car,0.0028,0.0004,0.0006,0.0022,0.0034
+TDC-2,WLTC,5,baseline_car,2.0643,0.0008,0.001,2.0633,2.0653
+TDC-3,WLTC,5,baseline_car,-0.0104,0.0005,0.0006,-0.0111,-0.01

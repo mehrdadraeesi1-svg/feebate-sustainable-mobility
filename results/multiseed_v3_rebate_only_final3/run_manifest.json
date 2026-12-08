@@ -1,0 +1,25 @@
+{
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "cycles": [
+    "WLTC",
+    "TDC-1",
+    "TDC-2",
+    "TDC-3"
+  ],
+  "population": 200,
+  "generations": 150,
+  "input_sha256": {
+    "WLTC": "230168fcaf6ca616f6bf51dcb2816826464d076db99c1601b78f4e2af6a4451e",
+    "TDC-1": "ac47ef58ae3d9d2bfc89f99a5ca04dae4479840ef9db0888b8855f7e0d69062a",
+    "TDC-2": "f7a959bb999daedab3e29cba492b130b017612dc509c77e0303634e36cfdf68f",
+    "TDC-3": "7221a1cbd662db120c1d0d658804e4bc90e47a0868f3d06dc393f2758899e9f2"
+  },
+  "fee_threshold_mode": "baseline_car",
+  "status": "complete"
+}

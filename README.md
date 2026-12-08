@@ -1,78 +1,44 @@
-# Feebate Sustainable Mobility
+# Feebate Sustainable Mobility — version 1.1.0 (manuscript revision 3)
 
-This repository provides the Python source code used for the downstream feebate-policy analysis and two author-owned Tehran driving profiles, TDC-2 and TDC-3, associated with the manuscript *A Data-Driven Framework for Sustainable Urban Mobility: Observed Local Driving Profiles, Life-Cycle Impacts, and Sensitivity-Informed Feebate Policy*.
+Code, policy-model inputs and results for *A Data-Driven Framework for Sustainable Urban Mobility: Observed Local
+Driving Profiles, Life-Cycle Impacts, and Sensitivity-Informed Feebate Policy* (Sustainable Cities and Society,
+SCSI-D-25-13810, revision 3), together with the authors' Tehran driving profiles TDC-2 and TDC-3.
 
-## Public-release scope
+## Changes from 1.0.0
+- Paired fiscal accounting: policy run minus no-feebate run under the same existing (price-gap) subsidies
+  (`model/policy_model_v3.py`); SCI computed before feebate transfers; fees are real charges.
+- One-off insurance (x1.03) and CO2 (x1.02) multipliers removed (`model/car_model_optimized.py`).
+- Localised inventory `model/inventory_v3/` (all four cycles; charge-balanced hybrids, EV at charging inlet,
+  first-generation Mirai FCHEV model).
+- NSGA-II (pymoo 0.6.2; population 200, 150 generations, 5 seeds) for two fee-threshold variants:
+  `results/multiseed_v3_main_final3/` (fleet-average threshold, main) and `results/multiseed_v3_rebate_only_final3/`.
+- All revision-3 sensitivities (`results/rev3_*`) and the CSV files of Supplementary Tables S1–S22
+  (`results/supplementary_r3/`).
 
-The repository includes:
-
-- Python code for the fleet, fiscal, TCO, sensitivity, and multi-objective optimization analyses;
-- vehicle-level exported inputs for TDC-2 and TDC-3; and
-- the TDC-2 and TDC-3 time-speed profiles on their archived 1-s grids and processed 5-s simulation grids.
-
-It does **not** include WLTC, TDC-1, the complete approximately 500-trip archive, proprietary AMESim model files, original GREET projects, manuscript files, or reviewer correspondence. Accordingly, the repository supports execution for TDC-2 and TDC-3 from exported vehicle-level inputs; it does not reproduce the complete physical simulation chain from first principles.
-
-## Folder structure
-
+## Contents
 ```text
-code/                              Python analysis and optimization code
-data/driving_cycles/source_1s/     archived TDC-2 and TDC-3 time-speed traces
-data/driving_cycles/processed_5s/  processed profiles supplied to simulation
+model/                     Python code; inventory_v3/ holds the vehicle-level inputs of the policy model
+tests/                     unit tests (30)
+baseline_subsidy_rates.json existing subsidy rates s_k
+data/driving_cycles/       TDC-2 and TDC-3 time-speed traces (1-s source, 5-s processed); time and speed only
+results/                   final optimisation archives, sensitivities and supplementary-table CSVs
 ```
+Not included: WLTC (UN GTR No. 15) and TDC-1 (Mafi et al., 2022) traces, proprietary AMESim models and their
+result files, and the GREET workbooks (download GREET 2025 from Argonne National Laboratory to rerun
+`run_rev3_greet1_inventory.py`). Figures 1–3 and Table S22 (`make_supp_s22_hybrid_soc.py`, which reads the AMESim result files) therefore cannot be
+regenerated from this record alone; every policy,
+fiscal and sensitivity result can.
 
-The driving-profile files contain elapsed time and vehicle speed only; geographic coordinates and driver identifiers are not included.
-
-## Installation
-
-Python 3.12 was used for the verified analysis environment.
-
+## Use
 ```bash
-python -m venv .venv
-# Windows PowerShell
-.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt        # Python 3.10-3.12
+python -m unittest discover -s tests             # 30 tests
+cd model
+python run_rev3_table10.py                        # one-way sensitivities (Table 10, Tables S1-S2)
+python make_supp_tables_r3.py                     # Tables S11-S21 (S12 is evaluated here)
+python run_multiseed.py --help                    # NSGA-II runs (full runs take several hours)
 ```
+All costs are present values to 2025 in constant 2024 USD.
 
-## Verification and use
-
-Run the fiscal-accounting unit tests:
-
-```bash
-cd code
-python -m unittest test_fiscal_accounting
-```
-
-Run a short functional test for the two released cases:
-
-```bash
-python run_multiseed.py --seeds 1 --cycles TDC-2 TDC-3 --pop 40 --gen 15 --out ../quick_test_results
-```
-
-Reproduce the optimization budget reported in the manuscript for the two released profiles:
-
-```bash
-python run_multiseed.py --seeds 1 2 3 4 5 --cycles TDC-2 TDC-3 --pop 200 --gen 150 --out ../multiseed_results
-```
-
-## Data provenance
-
-TDC-2 and TDC-3 are author-owned observed trips reused from prior work by Shojaeefard and Raeesi. They were recorded through an OBD-II-connected acquisition workflow at nominal 1-s intervals. Only elapsed time and speed are released here. The profiles correspond to previously used operating cases and are not presented as statistically representative Tehran driving cycles.
-
-Associated source publication:
-
-Shojaeefard, M. H., & Raeesi, M. (2024). Dynamic analysis and performance improvement of a GDI engine and fuel cell under real driving conditions using machine learning technique. *International Journal of Hydrogen Energy*. https://doi.org/10.1016/j.ijhydene.2023.10.102
-
-## Limitations
-
-The repository does not contain the proprietary AMESim project or a fully reconstructable GREET project. The code operates on exported vehicle-level inputs. The released TDC-2 and TDC-3 profiles are individual observed trips and must not be interpreted as a population-representative sample of Tehran driving.
-
-## Citation
-
-Citation metadata are provided in `CITATION.cff`. A version-specific Zenodo DOI will be added after the first GitHub release is archived.
-
-## Licenses
-
-The source code is provided under the MIT License in the repository-root
-`LICENSE` file. The author-owned TDC-2 and TDC-3 time-speed data are provided
-under the Creative Commons Attribution 4.0 International License (CC BY 4.0),
-as specified in `data/LICENSE`.
+## Licence
+MIT (code). The TDC-2 and TDC-3 traces are released under the same terms for research use.

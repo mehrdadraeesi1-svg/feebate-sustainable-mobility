@@ -1,0 +1,13 @@
+scenario,cycle,rank1_at_20,first_change_usd_t,rank1_at_230,EV_above_CNG_from_usd_t,EV_first_from_usd_t,EV_share_2039_at_230_pct
+Balanced,TDC-1,ICE_CNG,,ICE_CNG,,,6.02
+Balanced,TDC-2,HEV_CNG,,HEV_CNG,,,9.54
+Balanced,TDC-3,ICE_CNG,,ICE_CNG,,,3.8
+Balanced,WLTC,ICE_CNG,,ICE_CNG,,,2.99
+Economy-Focused,TDC-1,ICE_CNG,,ICE_CNG,,,0.04
+Economy-Focused,TDC-2,ICE_CNG,,ICE_CNG,,,0.05
+Economy-Focused,TDC-3,ICE_CNG,,ICE_CNG,,,0.04
+Economy-Focused,WLTC,ICE_CNG,,ICE_CNG,,,0.04
+Environment-Focused,TDC-1,HEV_CNG,,HEV_CNG,35.0,,37.89
+Environment-Focused,TDC-2,HEV_CNG,,HEV_CNG,20.0,,34.81
+Environment-Focused,TDC-3,HEV_CNG,,HEV_CNG,50.0,,31.85
+Environment-Focused,WLTC,HEV_CNG,,HEV_CNG,75.0,,27.0

@@ -1,0 +1,8 @@
+name,initial_fuel_consumption_recorded,initial_fuel_consumption_gap_removed,change_pct
+Gasoline,7.686,7.4827,-2.6453
+EV,14.148,14.1488,0.0054
+CNG,7.959,7.7527,-2.5915
+Gasoline HEV,4.126,3.952,-4.2172
+CNG HEV,3.907,3.753,-3.9416
+FCHEV,740.8,736.2,-0.621
+LPG,9.276,9.0202,-2.7572

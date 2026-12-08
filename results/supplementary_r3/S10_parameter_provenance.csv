@@ -1,0 +1,30 @@
+parameter,value,unit,source_or_interpretation
+Currency and price year,constant 2024 USD,-,All prices and damage costs
+Real discount rate,6,% per year,Screening rate; 4-10% in Table 10
+Ownership horizon,15,years,TCO and TCE
+Policy horizon,2025-2039,years,Present value to 2025; operating flows truncated at 2039
+Annual distance,15000,km/year,All technologies and cycles
+New sales,100000,vehicles/year,Market size
+Logit concentration lambda,15,-,10-25 in Table 10
+Partial-adjustment rho,0.9,-,0-0.95 in Table 10
+SCI steepness beta,5,-,3-10 in Table 10; baseline car scores 0.5
+Insurance,constant real,USD/year,No escalation factor
+CO2 value,20,USD 2024/t,No multiplier (former 1.02 removed); 10-250 in Table S18
+Local pollutants,Defra (2025) central,USD/g,"Transferred with PPP GDP per capita, elasticity 0.8 (Table S6)"
+Existing subsidy s_k,0.95,fraction,"Gasoline, CNG, LPG, electricity; 0 for hydrogen; price-gap basis; 0-0.95 in Table 10"
+Gasoline reference price,0.57,USD/L,"Within Q1-Q3 2024 Mideast Gulf FOB averages (Argus Media, 2024)"
+CNG reference price,0.09,USD/m3,Model assumption
+LPG reference price,0.57,USD/L,Model input; 0.31 USD/L (2024 Aramco CP) in Table 10
+Electricity reference price,0.032,USD/kWh,Model assumption
+Hydrogen price,14.0,USD/kg,Model assumption; unsubsidised
+Exchange rate,600000,IRR/USD,Fixed conversion at early-2024 open-market level
+BEV battery,41.5,kWh,"Modelled pack (96 cells, 3.6 V, 120 Ah); reference car 44.9 kWh"
+Hybrid battery,1.62,kWh,Sonata Hybrid production pack; not replaced
+FCHEV battery,1.6,kWh,"NiMH, 245 V / 6.5 Ah; not replaced"
+BEV battery replacement,"once at 160,000 km",-,"Year 11 -> 2030 table point, 80 USD/kWh = 3,320 USD undiscounted"
+Battery price table,"139 (2023), 113 (2025), 80 (2030), 71 (2050)",USD/kWh,2023: BloombergNEF (2023); other points model assumptions; nearest-year lookup
+Rebate cap / fee cap,30% / 30%,of price,Scenario assumptions; fee caps 10-20% in Table S12
+Instrument bounds,"x1 0-50,000; x2 0-1; x3 0-20",-,NSGA-II decision space
+Hybrid charge correction,"280 (gasoline), 254 (CNG)",g/kWh,Assumed fuel-equivalence coefficients; FCHEV 50 g H2/kWh
+Electricity mix,77.84 / 7.72 / 6.34 / 8.10,% gas / diesel / fuel oil / other,"Jorli et al. (2017), Iranian year 1395"
+Grid loss,12,%,Iranian transmission and distribution loss used in Table S21
