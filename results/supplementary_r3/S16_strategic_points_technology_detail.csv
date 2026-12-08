@@ -1,0 +1,169 @@
+variant,cycle,point,vehicle,SCI_pre,rebate_usd,fee_usd,support_fraction,share2039_pct,share2039_no_feebate_pct
+fleet_average,WLTC,Maximum_Sustainability,Gasoline,0.5,0.0,0.1664,0.0,1.318,2.5139
+fleet_average,WLTC,Maximum_Sustainability,EV,0.2903,0.0,0.1878,0.0,0.0567,0.1082
+fleet_average,WLTC,Maximum_Sustainability,CNG,0.7084,3299.8931,0.1129,0.206,60.8749,57.2497
+fleet_average,WLTC,Maximum_Sustainability,Gasoline HEV,0.5321,509.1321,0.0,0.0318,2.4228,4.0717
+fleet_average,WLTC,Maximum_Sustainability,CNG HEV,0.6757,2782.7577,0.0,0.1737,34.815,35.0789
+fleet_average,WLTC,Maximum_Sustainability,FCHEV,0.0039,0.0,0.3637,0.0,0.0008,0.0015
+fleet_average,WLTC,Maximum_Sustainability,LPG,0.4369,0.0,0.0929,0.0,0.5118,0.9761
+fleet_average,WLTC,Optimal_Compromise,Gasoline,0.5,0.0,1296.7975,0.0,1.6434,2.5139
+fleet_average,WLTC,Optimal_Compromise,EV,0.2903,0.0,1463.1371,0.0,0.0732,0.1082
+fleet_average,WLTC,Optimal_Compromise,CNG,0.7084,800.5454,879.564,0.2036,53.4414,57.2497
+fleet_average,WLTC,Optimal_Compromise,Gasoline HEV,0.5321,123.5141,0.0,0.0314,4.0228,4.0717
+fleet_average,WLTC,Optimal_Compromise,CNG HEV,0.6757,675.0897,0.0,0.1717,40.0669,35.0789
+fleet_average,WLTC,Optimal_Compromise,FCHEV,0.0039,0.0,2834.1625,0.0,0.0014,0.0015
+fleet_average,WLTC,Optimal_Compromise,LPG,0.4369,0.0,724.1354,0.0,0.7509,0.9761
+fleet_average,WLTC,Maximum_Profit,Gasoline,0.5,0.0,3000.0,0.0,1.5075,2.5139
+fleet_average,WLTC,Maximum_Profit,EV,0.2903,0.0,4547.9836,0.0,0.0591,0.1082
+fleet_average,WLTC,Maximum_Profit,CNG,0.7084,0.0,2734.0176,0.0,40.1992,57.2497
+fleet_average,WLTC,Maximum_Profit,Gasoline HEV,0.5321,0.0,0.0,0.0,5.9806,4.0717
+fleet_average,WLTC,Maximum_Profit,CNG HEV,0.6757,0.0,0.0,0.0,51.5243,35.0789
+fleet_average,WLTC,Maximum_Profit,FCHEV,0.0039,0.0,8809.6492,0.0,0.0021,0.0015
+fleet_average,WLTC,Maximum_Profit,LPG,0.4369,0.0,2250.8869,0.0,0.7273,0.9761
+fleet_average,TDC-1,Maximum_Sustainability,Gasoline,0.5,0.0,0.2027,0.0,1.0801,2.025
+fleet_average,TDC-1,Maximum_Sustainability,EV,0.4001,0.0,0.0173,0.0,0.2414,0.4526
+fleet_average,TDC-1,Maximum_Sustainability,CNG,0.723,3299.8524,0.1161,0.2212,60.7915,57.4201
+fleet_average,TDC-1,Maximum_Sustainability,Gasoline HEV,0.5636,940.4967,0.0,0.063,3.5579,5.2534
+fleet_average,TDC-1,Maximum_Sustainability,CNG HEV,0.6878,2779.1476,0.0,0.1863,33.8081,33.8721
+fleet_average,TDC-1,Maximum_Sustainability,FCHEV,0.0104,0.0,0.181,0.0,0.0007,0.0013
+fleet_average,TDC-1,Maximum_Sustainability,LPG,0.4513,0.0,0.1131,0.0,0.5203,0.9755
+fleet_average,TDC-1,Optimal_Compromise,Gasoline,0.5,0.0,997.5163,0.0,1.4664,2.025
+fleet_average,TDC-1,Optimal_Compromise,EV,0.4001,0.0,85.3624,0.0,0.429,0.4526
+fleet_average,TDC-1,Optimal_Compromise,CNG,0.723,506.1372,571.498,0.1548,55.0258,57.4201
+fleet_average,TDC-1,Optimal_Compromise,Gasoline HEV,0.5636,144.2551,0.0,0.0441,5.3477,5.2534
+fleet_average,TDC-1,Optimal_Compromise,CNG HEV,0.6878,426.2706,0.0,0.1304,36.9265,33.8721
+fleet_average,TDC-1,Optimal_Compromise,FCHEV,0.0104,0.0,890.6091,0.0,0.0013,0.0013
+fleet_average,TDC-1,Optimal_Compromise,LPG,0.4513,0.0,556.3914,0.0,0.8033,0.9755
+fleet_average,TDC-1,Maximum_Profit,Gasoline,0.5,0.0,3000.0,0.0,1.1796,2.025
+fleet_average,TDC-1,Maximum_Profit,EV,0.4001,0.0,372.9793,0.0,0.5694,0.4526
+fleet_average,TDC-1,Maximum_Profit,CNG,0.723,0.0,2497.0835,0.0,42.1768,57.4201
+fleet_average,TDC-1,Maximum_Profit,Gasoline HEV,0.5636,0.0,0.0,0.0,7.4393,5.2534
+fleet_average,TDC-1,Maximum_Profit,CNG HEV,0.6878,0.0,0.0,0.0,47.9656,33.8721
+fleet_average,TDC-1,Maximum_Profit,FCHEV,0.0104,0.0,3891.3965,0.0,0.0018,0.0013
+fleet_average,TDC-1,Maximum_Profit,LPG,0.4513,0.0,2431.0773,0.0,0.6675,0.9755
+fleet_average,TDC-2,Maximum_Sustainability,Gasoline,0.5,0.0,3000.0,0.0,0.332,1.17
+fleet_average,TDC-2,Maximum_Sustainability,EV,0.5333,857.5372,0.0,0.0,1.0664,1.9283
+fleet_average,TDC-2,Maximum_Sustainability,CNG,0.7268,3300.0,3300.0,0.0,15.9727,35.1153
+fleet_average,TDC-2,Maximum_Sustainability,Gasoline HEV,0.6714,4412.5788,0.0,0.0,18.4109,15.3
+fleet_average,TDC-2,Maximum_Sustainability,CNG HEV,0.7446,6296.9584,0.0,0.0,64.0504,45.8658
+fleet_average,TDC-2,Maximum_Sustainability,FCHEV,0.0233,0.0,1823.2971,0.0,0.0004,0.0009
+fleet_average,TDC-2,Maximum_Sustainability,LPG,0.4576,0.0,3600.0,0.0,0.1672,0.6197
+fleet_average,TDC-2,Optimal_Compromise,Gasoline,0.5,0.0,3000.0,0.0,0.4377,1.17
+fleet_average,TDC-2,Optimal_Compromise,EV,0.5333,339.8401,0.0,0.0001,1.5809,1.9283
+fleet_average,TDC-2,Optimal_Compromise,CNG,0.7268,2313.7992,3300.0,0.001,21.0438,35.1153
+fleet_average,TDC-2,Optimal_Compromise,Gasoline HEV,0.6714,1748.6951,0.0,0.0007,17.899,15.3
+fleet_average,TDC-2,Optimal_Compromise,CNG HEV,0.7446,2495.4706,0.0,0.001,58.8247,45.8658
+fleet_average,TDC-2,Optimal_Compromise,FCHEV,0.0233,0.0,1823.8005,0.0,0.0007,0.0009
+fleet_average,TDC-2,Optimal_Compromise,LPG,0.4576,0.0,3600.0,0.0,0.2132,0.6197
+fleet_average,TDC-2,Maximum_Profit,Gasoline,0.5,0.0,3000.0,0.0,0.6265,1.17
+fleet_average,TDC-2,Maximum_Profit,EV,0.5333,0.0,0.0,0.0,2.43,1.9283
+fleet_average,TDC-2,Maximum_Profit,CNG,0.7268,0.0,3300.0,0.0,19.5651,35.1153
+fleet_average,TDC-2,Maximum_Profit,Gasoline HEV,0.6714,0.0,0.0,0.0,19.2812,15.3
+fleet_average,TDC-2,Maximum_Profit,CNG HEV,0.7446,0.0,0.0,0.0,57.8005,45.8658
+fleet_average,TDC-2,Maximum_Profit,FCHEV,0.0233,0.0,1823.8815,0.0,0.0011,0.0009
+fleet_average,TDC-2,Maximum_Profit,LPG,0.4576,0.0,3600.0,0.0,0.2954,0.6197
+fleet_average,TDC-3,Maximum_Sustainability,Gasoline,0.5,0.0,0.0588,0.0,1.2586,2.3815
+fleet_average,TDC-3,Maximum_Sustainability,EV,0.3154,0.0,0.0505,0.0,0.0789,0.1493
+fleet_average,TDC-3,Maximum_Sustainability,CNG,0.7138,3300.0,0.0369,0.2128,62.526,58.8096
+fleet_average,TDC-3,Maximum_Sustainability,Gasoline HEV,0.5371,573.0527,0.0,0.037,2.535,4.1559
+fleet_average,TDC-3,Maximum_Sustainability,CNG HEV,0.6763,2721.8296,0.0,0.1755,33.0848,33.5258
+fleet_average,TDC-3,Maximum_Sustainability,FCHEV,0.0051,0.0,0.1012,0.0,0.0008,0.0014
+fleet_average,TDC-3,Maximum_Sustainability,LPG,0.4406,0.0,0.0319,0.0,0.516,0.9764
+fleet_average,TDC-3,Optimal_Compromise,Gasoline,0.5,0.0,1099.1453,0.0,1.6593,2.3815
+fleet_average,TDC-3,Optimal_Compromise,EV,0.3154,0.0,943.3752,0.0,0.1131,0.1493
+fleet_average,TDC-3,Optimal_Compromise,CNG,0.7138,646.9932,689.4429,0.2061,56.0405,58.8096
+fleet_average,TDC-3,Optimal_Compromise,Gasoline HEV,0.5371,112.3437,0.0,0.0358,4.1393,4.1559
+fleet_average,TDC-3,Optimal_Compromise,CNG HEV,0.6763,533.599,0.0,0.17,37.2595,33.5258
+fleet_average,TDC-3,Optimal_Compromise,FCHEV,0.0051,0.0,1890.7966,0.0,0.0014,0.0014
+fleet_average,TDC-3,Optimal_Compromise,LPG,0.4406,0.0,595.5427,0.0,0.7869,0.9764
+fleet_average,TDC-3,Maximum_Profit,Gasoline,0.5,0.0,3000.0,0.0,1.4253,2.3815
+fleet_average,TDC-3,Maximum_Profit,EV,0.3154,0.0,3593.7947,0.0,0.0918,0.1493
+fleet_average,TDC-3,Maximum_Profit,CNG,0.7138,0.0001,2626.4376,0.0,42.6005,58.8096
+fleet_average,TDC-3,Maximum_Profit,Gasoline HEV,0.5371,0.0,0.0,0.0,6.0835,4.1559
+fleet_average,TDC-3,Maximum_Profit,CNG HEV,0.6763,0.0001,0.0,0.0,49.0757,33.5258
+fleet_average,TDC-3,Maximum_Profit,FCHEV,0.0051,0.0,7203.003,0.0,0.002,0.0014
+fleet_average,TDC-3,Maximum_Profit,LPG,0.4406,0.0,2268.7242,0.0,0.7212,0.9764
+baseline_car,WLTC,Maximum_Sustainability,Gasoline,0.5,0.0,0.0,0.0,1.3181,2.5139
+baseline_car,WLTC,Maximum_Sustainability,EV,0.2903,0.0,486.0107,0.0,0.0518,0.1082
+baseline_car,WLTC,Maximum_Sustainability,CNG,0.7084,3299.8764,0.0,0.2079,60.8788,57.2497
+baseline_car,WLTC,Maximum_Sustainability,Gasoline HEV,0.5321,509.1295,0.0,0.0321,2.4229,4.0717
+baseline_car,WLTC,Maximum_Sustainability,CNG HEV,0.6757,2782.7436,0.0,0.1753,34.8159,35.0789
+baseline_car,WLTC,Maximum_Sustainability,FCHEV,0.0039,0.0,4491.8695,0.0,0.0008,0.0015
+baseline_car,WLTC,Maximum_Sustainability,LPG,0.4369,0.0,0.0,0.0,0.5118,0.9761
+baseline_car,WLTC,Optimal_Compromise,Gasoline,0.5,0.0,0.0,0.0,1.8012,2.5139
+baseline_car,WLTC,Optimal_Compromise,EV,0.2903,0.0,514.763,0.0,0.0692,0.1082
+baseline_car,WLTC,Optimal_Compromise,CNG,0.7084,1545.2458,0.0,0.2057,59.3314,57.2497
+baseline_car,WLTC,Optimal_Compromise,Gasoline HEV,0.5321,238.412,0.0,0.0317,3.1251,4.0717
+baseline_car,WLTC,Optimal_Compromise,CNG HEV,0.6757,1303.086,0.0,0.1734,34.9727,35.0789
+baseline_car,WLTC,Optimal_Compromise,FCHEV,0.0039,0.0,4757.6073,0.0,0.001,0.0015
+baseline_car,WLTC,Optimal_Compromise,LPG,0.4369,0.0,0.0,0.0,0.6994,0.9761
+baseline_car,WLTC,Maximum_Profit,Gasoline,0.5,0.0,0.0,0.0,2.5142,2.5139
+baseline_car,WLTC,Maximum_Profit,EV,0.2903,0.0,517.0472,0.0,0.0952,0.1082
+baseline_car,WLTC,Maximum_Profit,CNG,0.7084,0.0,0.0,0.0,57.2572,57.2497
+baseline_car,WLTC,Maximum_Profit,Gasoline HEV,0.5321,0.0,0.0,0.0,4.0722,4.0717
+baseline_car,WLTC,Maximum_Profit,CNG HEV,0.6757,0.0,0.0,0.0,35.0835,35.0789
+baseline_car,WLTC,Maximum_Profit,FCHEV,0.0039,0.0,4778.719,0.0,0.0014,0.0015
+baseline_car,WLTC,Maximum_Profit,LPG,0.4369,0.0,0.0,0.0,0.9762,0.9761
+baseline_car,TDC-1,Maximum_Sustainability,Gasoline,0.5,0.0,0.0,0.0,1.0803,2.025
+baseline_car,TDC-1,Maximum_Sustainability,EV,0.4001,0.0,0.0,0.0,0.2414,0.4526
+baseline_car,TDC-1,Maximum_Sustainability,CNG,0.723,3299.2073,0.0,0.2201,60.7914,57.4201
+baseline_car,TDC-1,Maximum_Sustainability,Gasoline HEV,0.5636,940.3128,0.0,0.0627,3.558,5.2534
+baseline_car,TDC-1,Maximum_Sustainability,CNG HEV,0.6878,2778.6042,0.0,0.1854,33.8077,33.8721
+baseline_car,TDC-1,Maximum_Sustainability,FCHEV,0.0104,0.0,0.0,0.0,0.0007,0.0013
+baseline_car,TDC-1,Maximum_Sustainability,LPG,0.4513,0.0,0.0,0.0,0.5204,0.9755
+baseline_car,TDC-1,Optimal_Compromise,Gasoline,0.5,0.0,0.0,0.0,1.4788,2.025
+baseline_car,TDC-1,Optimal_Compromise,EV,0.4001,0.0,0.0,0.0,0.3305,0.4526
+baseline_car,TDC-1,Optimal_Compromise,CNG,0.723,1491.7339,0.0,0.2191,59.2978,57.4201
+baseline_car,TDC-1,Optimal_Compromise,Gasoline HEV,0.5636,425.1617,0.0,0.0625,4.3378,5.2534
+baseline_car,TDC-1,Optimal_Compromise,CNG HEV,0.6878,1256.3436,0.0,0.1845,33.8417,33.8721
+baseline_car,TDC-1,Optimal_Compromise,FCHEV,0.0104,0.0,0.0,0.0,0.001,0.0013
+baseline_car,TDC-1,Optimal_Compromise,LPG,0.4513,0.0,0.0,0.0,0.7124,0.9755
+baseline_car,TDC-1,Maximum_Profit,Gasoline,0.5,0.0,0.0,0.0,2.025,2.025
+baseline_car,TDC-1,Maximum_Profit,EV,0.4001,0.0,0.0,0.0,0.4526,0.4526
+baseline_car,TDC-1,Maximum_Profit,CNG,0.723,0.0,0.0,0.0,57.4201,57.4201
+baseline_car,TDC-1,Maximum_Profit,Gasoline HEV,0.5636,0.0,0.0,0.0,5.2534,5.2534
+baseline_car,TDC-1,Maximum_Profit,CNG HEV,0.6878,0.0,0.0,0.0,33.8721,33.8721
+baseline_car,TDC-1,Maximum_Profit,FCHEV,0.0104,0.0,0.0,0.0,0.0013,0.0013
+baseline_car,TDC-1,Maximum_Profit,LPG,0.4513,0.0,0.0,0.0,0.9755,0.9755
+baseline_car,TDC-2,Maximum_Sustainability,Gasoline,0.5,0.0,0.0,0.0,0.4885,1.17
+baseline_car,TDC-2,Maximum_Sustainability,EV,0.5333,857.9541,0.0,0.0,0.966,1.9283
+baseline_car,TDC-2,Maximum_Sustainability,CNG,0.7268,3300.0,0.0,0.0,26.2795,35.1153
+baseline_car,TDC-2,Maximum_Sustainability,Gasoline HEV,0.6714,4414.7239,0.0,0.0,16.1273,15.3
+baseline_car,TDC-2,Maximum_Sustainability,CNG HEV,0.7446,6300.0,0.0,0.0,55.8797,45.8658
+baseline_car,TDC-2,Maximum_Sustainability,FCHEV,0.0233,0.0,0.0,0.0,0.0004,0.0009
+baseline_car,TDC-2,Maximum_Sustainability,LPG,0.4576,0.0,0.0,0.0,0.2587,0.6197
+baseline_car,TDC-2,Optimal_Compromise,Gasoline,0.5,0.0,0.0,0.0,0.7493,1.17
+baseline_car,TDC-2,Optimal_Compromise,EV,0.5333,311.8926,0.0,0.0,1.3428,1.9283
+baseline_car,TDC-2,Optimal_Compromise,CNG,0.7268,2123.5187,0.0,0.0,35.7387,35.1153
+baseline_car,TDC-2,Optimal_Compromise,Gasoline HEV,0.6714,1604.8872,0.0,0.0,14.5211,15.3
+baseline_car,TDC-2,Optimal_Compromise,CNG HEV,0.7446,2290.2499,0.0,0.0,47.2507,45.8658
+baseline_car,TDC-2,Optimal_Compromise,FCHEV,0.0233,0.0,0.0,0.0,0.0006,0.0009
+baseline_car,TDC-2,Optimal_Compromise,LPG,0.4576,0.0,0.0,0.0,0.3969,0.6197
+baseline_car,TDC-2,Maximum_Profit,Gasoline,0.5,0.0,0.0,0.0,1.17,1.17
+baseline_car,TDC-2,Maximum_Profit,EV,0.5333,0.0,0.0,0.0,1.9283,1.9283
+baseline_car,TDC-2,Maximum_Profit,CNG,0.7268,0.0,0.0,0.0,35.1153,35.1153
+baseline_car,TDC-2,Maximum_Profit,Gasoline HEV,0.6714,0.0,0.0,0.0,15.3,15.3
+baseline_car,TDC-2,Maximum_Profit,CNG HEV,0.7446,0.0,0.0,0.0,45.8658,45.8658
+baseline_car,TDC-2,Maximum_Profit,FCHEV,0.0233,0.0,0.0,0.0,0.0009,0.0009
+baseline_car,TDC-2,Maximum_Profit,LPG,0.4576,0.0,0.0,0.0,0.6197,0.6197
+baseline_car,TDC-3,Maximum_Sustainability,Gasoline,0.5,0.0,0.0,0.0,1.2587,2.3815
+baseline_car,TDC-3,Maximum_Sustainability,EV,0.3154,0.0,0.0,0.0,0.0789,0.1493
+baseline_car,TDC-3,Maximum_Sustainability,CNG,0.7138,3300.0,0.0,0.1948,62.5208,58.8096
+baseline_car,TDC-3,Maximum_Sustainability,Gasoline HEV,0.5371,573.155,0.0,0.0338,2.535,4.1559
+baseline_car,TDC-3,Maximum_Sustainability,CNG HEV,0.6763,2722.3155,0.0,0.1607,33.0898,33.5258
+baseline_car,TDC-3,Maximum_Sustainability,FCHEV,0.0051,0.0,2996.8779,0.0,0.0007,0.0014
+baseline_car,TDC-3,Maximum_Sustainability,LPG,0.4406,0.0,0.0,0.0,0.5161,0.9764
+baseline_car,TDC-3,Optimal_Compromise,Gasoline,0.5,0.0,0.0,0.0,1.725,2.3815
+baseline_car,TDC-3,Optimal_Compromise,EV,0.3154,0.0,0.0,0.0,0.1082,0.1493
+baseline_car,TDC-3,Optimal_Compromise,CNG,0.7138,1510.4661,0.0,0.2127,60.8963,58.8096
+baseline_car,TDC-3,Optimal_Compromise,Gasoline HEV,0.5371,262.2768,0.0,0.0369,3.2482,4.1559
+baseline_car,TDC-3,Optimal_Compromise,CNG HEV,0.6763,1245.7367,0.0,0.1754,33.314,33.5258
+baseline_car,TDC-3,Optimal_Compromise,FCHEV,0.0051,0.0,3010.7459,0.0,0.001,0.0014
+baseline_car,TDC-3,Optimal_Compromise,LPG,0.4406,0.0,0.0,0.0,0.7072,0.9764
+baseline_car,TDC-3,Maximum_Profit,Gasoline,0.5,0.0,0.0,0.0,2.3816,2.3815
+baseline_car,TDC-3,Maximum_Profit,EV,0.3154,0.0,0.0,0.0,0.1493,0.1493
+baseline_car,TDC-3,Maximum_Profit,CNG,0.7138,0.0,0.0,0.0,58.8096,58.8096
+baseline_car,TDC-3,Maximum_Profit,Gasoline HEV,0.5371,0.0,0.0,0.0,4.1559,4.1559
+baseline_car,TDC-3,Maximum_Profit,CNG HEV,0.6763,0.0,0.0,0.0,33.5258,33.5258
+baseline_car,TDC-3,Maximum_Profit,FCHEV,0.0051,0.0,3015.1495,0.0,0.0014,0.0014
+baseline_car,TDC-3,Maximum_Profit,LPG,0.4406,0.0,0.0,0.0,0.9764,0.9764

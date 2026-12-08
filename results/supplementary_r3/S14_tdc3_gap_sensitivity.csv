@@ -1,0 +1,7 @@
+case,scenario,rank1_SCI,top_share,top_share_pct,second,incremental_cost_bn,SCI_ICE,SCI_EV,SCI_ICE_CNG,SCI_HEV,SCI_HEV_CNG,SCI_FCHEV,SCI_LPG
+recorded (gap = standstill),Balanced,ICE_CNG,ICE_CNG,60.8902,HEV_CNG,1.8284,0.5,0.3154,0.7138,0.5371,0.6763,0.0051,0.4406
+recorded (gap = standstill),Economy-Focused,ICE_CNG,ICE_CNG,82.7894,ICE,0.5827,0.5,0.0725,0.5905,0.2475,0.2835,0.0,0.4037
+recorded (gap = standstill),Environment-Focused,HEV_CNG,HEV_CNG,75.8446,HEV,2.7859,0.5,0.4216,0.6558,0.7043,0.8077,0.0475,0.5278
+gap removed,Balanced,ICE_CNG,ICE_CNG,60.4501,HEV_CNG,1.8342,0.5,0.3067,0.714,0.5407,0.6776,0.005,0.4411
+gap removed,Economy-Focused,ICE_CNG,ICE_CNG,82.7459,ICE,0.5853,0.5,0.071,0.5904,0.2487,0.2838,0.0,0.404
+gap removed,Environment-Focused,HEV_CNG,HEV_CNG,75.6385,HEV,2.8061,0.5,0.4058,0.6566,0.7074,0.8093,0.0455,0.5282
